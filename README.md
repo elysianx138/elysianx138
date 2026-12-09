@@ -2,87 +2,55 @@
 
 # Hi, I'm elysianx 👋
 
-**CS Undergraduate · Indie Builder · Open Source Contributor · C++ & Linux Learner**
+**CS Undergraduate · Indie Game Dev · AI Workflows & Systems Builder**
 
-Based in Hong Kong 🇭🇰 · Building [Eido](https://eidooc.com) & learning systems programming
+Based in Hong Kong 🇭🇰 · Writing at [elysianx138.github.io](https://elysianx138.github.io)
+
+[![Blog](https://img.shields.io/badge/Blog-elysianx138.github.io-E85D4A?style=flat-square&logo=bookstack&logoColor=white)](https://elysianx138.github.io)
+[![itch.io](https://img.shields.io/badge/Games-itch.io-FA5C5C?style=flat-square&logo=itch.io&logoColor=white)](https://elysianx1f.itch.io)
+[![X](https://img.shields.io/badge/X-@Elysianx1f-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Elysianx1f)
+[![dev.to](https://img.shields.io/badge/dev.to-elysianx138-0A0A0A?style=flat-square&logo=dev.to&logoColor=white)](https://dev.to/elysianx138/)
 
 </div>
 
 ---
 
-## ✨ Featured Product
+## 🚀 Selected Work
 
-**[🎨 Eido (eidooc.com)](https://eidooc.com)** — A private, subscription-free AI art & storytelling studio built for Original Character (OC) creators and romance writers.
-- 🔒 **100% Private Workspace** — No public feed, never trains on user creations.
-- 👥 **Multi-OC Consistency** — Place 2–4 characters in one frame with height differences and minimal color bleeding.
-- 🎬 **Motion, Audio & Merch Studio** — Short cinematic clips, multi-OC voiced dialogues, and free local export for character cards, polaroids & badges.
+*Only the projects I'm genuinely proud of shipping.*
 
----
-
-## 🚀 Pinned Projects
-
-| Project | What it is | Stack |
-|---------|-----------|-------|
-| **[🎨 Eido](https://eidooc.com)** | Private, credit-based AI art & storytelling studio for OC creators | Python · FastAPI · AI Workflows |
-| **🤖 Chat_Agent** | RAG knowledge-base Q&A agent, deployed live on Railway | LangChain · FastAPI · Chroma · MCP |
-| **🌐 elysianx.github.io** | Full-stack personal site & blog built from scratch | Python · Flask · HTML/CSS/JS |
-| **📚 North-star-of-CS** | My CS learning journal — C++, Redis, Docker, security, hands-on | C++ · Python · Redis · Docker |
-| **🐧 Linux-system-lab** | Hands-on notes and labs for C++ and Linux systems programming | C++ · Linux |
+| Project | What it is | Highlights |
+| :--- | :--- | :--- |
+| **[🧩 extracting-asset-skill](https://github.com/elysianx138/awesome-extracting-asset-skill)** | Open-source Agent Skill that extracts reusable 3D & UI assets from finished games | Universal Base + Style Pack · Line-number CLI search · Zero-PNG live showroom |
+| **[🎮 Cozy Browser Games](https://elysianx1f.itch.io)** | Solo indie games shipped on itch.io (*Drift Diary*, *Derpy Blobs*, *DNA Evolution*) | 44 procedural Three.js 3D assets · Physics merge · Arcade loops |
+| **[🤖 Mini_Dispatch](https://github.com/elysianx138/Mini_Dispatch)** | Multi-robot inspection dispatch simulator (ROS2 cluster scheduling abstraction) | Task allocation · Pathfinding · Collision avoidance |
+| **[🌐 elysianx138.github.io](https://elysianx138.github.io)** | Personal indie studio & static Markdown blog with spring-physics motion | React · TypeScript · Tailwind · Framer Motion |
+| **[🎨 Eido](https://eidooc.com)** | Private, subscription-free AI art & storytelling studio for OC creators | Multi-OC consistency · Motion & audio · Permanent credits |
 
 ---
 
 ## 🤝 Open Source Contributions
 
-*Code merged into projects I don't own — the contributions I'm most proud of.*
-
 | Project | PR | Status |
-|---------|-----|--------|
+| :--- | :--- | :--- |
 | [NovaCode37/Prism-platform](https://github.com/NovaCode37/Prism-platform) | Add `/api/health` endpoint for uptime monitoring | ✅ Merged |
 | [TianciJ/RAG-CHAT](https://github.com/TianciJ/RAG-CHAT) | Fix `config.py` + sqlite checkpoint graph compatibility | ✅ Merged |
 | [helloalp/helloalp.github.io](https://github.com/helloalp/helloalp.github.io) | Add Docker support + rewrite README | ✅ Merged |
 
-> Always open to `good first issue`s — docs, tests, and bug fixes all count. Every PR is a chance to learn from a real maintainer's review.
-
 ---
 
-## 🎯 Current Focus
-
-| 🛠️ Building | 📖 Learning |
-|-------------|-------------|
-| **[Eido (eidooc.com)](https://eidooc.com)** & indie web tools | C++ & Linux systems programming |
-| **🐧 Linux-system-lab** & open source PRs | Distributed systems & inference optimization |
-| Personal blog & indie games | Writing about engineering, products, and life |
-
-**Read my writing on dev.to:** https://dev.to/elysianx138/
-
----
-
-## ⚡ Tech Stack
+## ⚡ Core Stack
 
 <div align="center">
 
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-</div>
-
----
-
-## 📫 Let's Connect
-
-<div align="center">
-
-[![Eido](https://img.shields.io/badge/Eido-eidooc.com-6C5CE7?style=flat-square&logo=sparkles&logoColor=white)](https://eidooc.com)
-[![GitHub](https://img.shields.io/badge/GitHub-elysianx138-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/elysianx138)
-[![Twitter](https://img.shields.io/badge/Twitter-@johnchenmOwn-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/johnchenmOwn)
-[![Email](https://img.shields.io/badge/Email-elysianx138@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:elysianx138@gmail.com)
 
 </div>
 
@@ -90,6 +58,8 @@ Based in Hong Kong 🇭🇰 · Building [Eido](https://eidooc.com) & learning sy
 
 <div align="center">
 
-<sub>Always learning, always shipping. ⭐ on a repo means a lot.</sub>
+📫 Reach me at [elysianx138@gmail.com](mailto:elysianx138@gmail.com) or [@Elysianx1f](https://x.com/Elysianx1f)
+
+<sub>Always learning, always shipping.</sub>
 
 </div>
