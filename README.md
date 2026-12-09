@@ -2,11 +2,32 @@
 
 # Hi, I'm elysianx 👋
 
-**CS Undergraduate · Open Source Contributor · C++ Learner · Writer**
+**CS Undergraduate · Indie Builder · Open Source Contributor · C++ & Linux Learner**
 
-Based in Hong Kong 🇭🇰 · Learning C++ and Linux 
+Based in Hong Kong 🇭🇰 · Building [Eido](https://eidooc.com) & learning systems programming
 
 </div>
+
+---
+
+## ✨ Featured Product
+
+**[🎨 Eido (eidooc.com)](https://eidooc.com)** — A private, subscription-free AI art & storytelling studio built for Original Character (OC) creators and romance writers.
+- 🔒 **100% Private Workspace** — No public feed, never trains on user creations.
+- 👥 **Multi-OC Consistency** — Place 2–4 characters in one frame with height differences and minimal color bleeding.
+- 🎬 **Motion, Audio & Merch Studio** — Short cinematic clips, multi-OC voiced dialogues, and free local export for character cards, polaroids & badges.
+
+---
+
+## 🚀 Pinned Projects
+
+| Project | What it is | Stack |
+|---------|-----------|-------|
+| **[🎨 Eido](https://eidooc.com)** | Private, credit-based AI art & storytelling studio for OC creators | Python · FastAPI · AI Workflows |
+| **🤖 Chat_Agent** | RAG knowledge-base Q&A agent, deployed live on Railway | LangChain · FastAPI · Chroma · MCP |
+| **🌐 elysianx.github.io** | Full-stack personal site & blog built from scratch | Python · Flask · HTML/CSS/JS |
+| **📚 North-star-of-CS** | My CS learning journal — C++, Redis, Docker, security, hands-on | C++ · Python · Redis · Docker |
+| **🐧 Linux-system-lab** | Hands-on notes and labs for C++ and Linux systems programming | C++ · Linux |
 
 ---
 
@@ -20,18 +41,7 @@ Based in Hong Kong 🇭🇰 · Learning C++ and Linux
 | [TianciJ/RAG-CHAT](https://github.com/TianciJ/RAG-CHAT) | Fix `config.py` + sqlite checkpoint graph compatibility | ✅ Merged |
 | [helloalp/helloalp.github.io](https://github.com/helloalp/helloalp.github.io) | Add Docker support + rewrite README | ✅ Merged |
 
-> Currently hunting for `good first issue`s — docs, tests, and bug fixes all count. Every PR is a chance to learn from a real maintainer's review.
-
----
-
-## 🚀 Pinned Projects
-
-| Project | What it is | Stack |
-|---------|-----------|-------|
-| **🤖 Chat_Agent** | RAG knowledge-base Q&A agent, deployed live on Railway | LangChain · FastAPI · Chroma · MCP |
-| **🌐 elysianx.github.io** | Full-stack personal site built from scratch | Python · Flask · HTML/CSS/JS |
-| **📚 North-star-of-CS** | My CS learning journal — C++, Redis, Docker, security, hands-on | C++ · Python · Redis · Docker |
-| **🐧 Linux-system-lab** | My C++ and Linux learning document - C++ and Linux | C++ · Linux |
+> Always open to `good first issue`s — docs, tests, and bug fixes all count. Every PR is a chance to learn from a real maintainer's review.
 
 ---
 
@@ -39,11 +49,11 @@ Based in Hong Kong 🇭🇰 · Learning C++ and Linux
 
 | 🛠️ Building | 📖 Learning |
 |-------------|-------------|
-| **🐧 Linux-system-lab**  | technology stack -- C++ and Linux |
-| Open source contributions | Distributed systems & inference optimization |
-| my personal IP | Now I'm trying to write my blog about my learning journal or my thinking about my life |
+| **[Eido (eidooc.com)](https://eidooc.com)** & indie web tools | C++ & Linux systems programming |
+| **🐧 Linux-system-lab** & open source PRs | Distributed systems & inference optimization |
+| Personal blog & indie games | Writing about engineering, products, and life |
 
-**If you want to konw more about me, please follow my blog** : https://dev.to/elysianx138/
+**Read my writing on dev.to:** https://dev.to/elysianx138/
 
 ---
 
@@ -69,6 +79,7 @@ Based in Hong Kong 🇭🇰 · Learning C++ and Linux
 
 <div align="center">
 
+[![Eido](https://img.shields.io/badge/Eido-eidooc.com-6C5CE7?style=flat-square&logo=sparkles&logoColor=white)](https://eidooc.com)
 [![GitHub](https://img.shields.io/badge/GitHub-elysianx138-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/elysianx138)
 [![Twitter](https://img.shields.io/badge/Twitter-@johnchenmOwn-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/johnchenmOwn)
 [![Email](https://img.shields.io/badge/Email-elysianx138@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:elysianx138@gmail.com)
