@@ -33,9 +33,10 @@ Based in Hong Kong 🇭🇰 · Writing at [elysianx138.github.io](https://elysia
 
 | Project | PR | Status |
 | :--- | :--- | :--- |
-| [NovaCode37/Prism-platform](https://github.com/NovaCode37/Prism-platform) | Add `/api/health` endpoint for uptime monitoring | ✅ Merged |
-| [TianciJ/RAG-CHAT](https://github.com/TianciJ/RAG-CHAT) | Fix `config.py` + sqlite checkpoint graph compatibility | ✅ Merged |
-| [helloalp/helloalp.github.io](https://github.com/helloalp/helloalp.github.io) | Add Docker support + rewrite README | ✅ Merged |
+| **[maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed)** *(⭐ 6.1k)* | [PR #564](https://github.com/maziyarpanahi/openmed/pull/564) · Add `docker-compose.yml` with HF cache volume & healthcheck | ✅ Merged |
+| **[NovaCode37/Prism-platform](https://github.com/NovaCode37/Prism-platform)** *(⭐ 242)* | Add `/api/health` endpoint for uptime monitoring | ✅ Merged |
+| [TianciJ/RAG-CHAT](https://github.com/TianciJ/RAG-CHAT) | [PR #2](https://github.com/TianciJ/RAG-CHAT/pull/2) · Fix `config.py` & sqlite checkpoint graph compatibility | ✅ Merged |
+| [helloalp/helloalp.github.io](https://github.com/helloalp/helloalp.github.io) | [PR #1](https://github.com/helloalp/helloalp.github.io/pull/1) · Add Docker support & rewrite README | ✅ Merged |
 
 ---
 
